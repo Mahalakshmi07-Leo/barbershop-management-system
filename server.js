@@ -12,7 +12,6 @@ const PORT = process.env.PORT || 3000;
 // ==============================
 // MIDDLEWARE
 // ==============================
-
 app.use(express.json());
 
 app.set("trust proxy", 1);
