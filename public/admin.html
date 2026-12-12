@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Barbershop - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-page">
+
+    <nav class="admin-navbar">
+        <h2>ELITE BARBERSHOP</h2>
+        <button onclick="logoutAdmin()">Logout</button>
+    </nav>
+
+    <main class="admin-container">
+
+        <!-- Dashboard Heading -->
+        <section class="admin-heading">
+            <h1>Admin Dashboard</h1>
+            <p>Manage your barbershop appointments</p>
+        </section>
+
+        <!-- Dashboard Cards -->
+        <div class="dashboard-cards">
+
+            <div class="card">
+                <h3>Total Bookings</h3>
+                <h2 id="totalBookings">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <h2 id="pendingBookings">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Confirmed</h3>
+                <h2 id="confirmedBookings">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Cancelled</h3>
+                <h2 id="cancelledBookings">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <h2 id="completedBookings">0</h2>
+            </div>
+
+        </div>
+
+        <!-- Download Bookings -->
+        <section class="booking-panel">
+            <button onclick="exportBookings()">
+                Download Bookings
+            </button>
+        </section>
+
+        <!-- Service Statistics -->
+        <section class="booking-panel">
+            <h2>Service Statistics</h2>
+            <div id="serviceStats"></div>
+        </section>
+
+        <!-- Monthly Booking Statistics -->
+        <section class="booking-panel">
+            <h2>Monthly Booking Statistics</h2>
+            <div id="monthlyStats"></div>
+        </section>
+
+        <!-- All Customer Bookings -->
+        <section class="booking-panel">
+
+            <h2>All Customer Bookings</h2>
+
+            <div class="search-filter">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search customer name..."
+                    oninput="filterBookings()"
+                >
+
+                <select
+                    id="statusFilter"
+                    onchange="filterBookings()"
+                >
+                    <option value="All">All Bookings</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Confirmed">Confirmed</option>
+                    <option value="Completed">Completed</option>
+                    <option value="Cancelled">Cancelled</option>
+                </select>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Customer Name</th>
+                            <th>Phone</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Service</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="bookingList"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

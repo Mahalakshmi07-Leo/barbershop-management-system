@@ -1,0 +1,497 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f5f7;
+    color: #222;
+    padding: 25px;
+}
+
+h1 {
+    background: #202020;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+h2 {
+    margin: 20px 0;
+    color: #202020;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    text-align: center;
+    border-top: 4px solid #c58b45;
+}
+
+.card h3 {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #c58b45;
+    font-size: 30px;
+}
+
+input, select {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 5px;
+}
+
+button {
+    background: #202020;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+button:hover {
+    background: #c58b45;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th {
+    background: #202020;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #fff8ed;
+}
+
+.search-filter {
+    margin: 15px 0;
+}
+
+@media (max-width: 768px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+}
+.navbar {
+    background: #202020;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: #e0a653;
+    text-decoration: none;
+}
+
+.hero {
+    background: #292929;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+}
+
+.book-link {
+    display: inline-block;
+    margin-top: 25px;
+    background: #c58b45;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.services, .booking-section {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.service-card h3 {
+    margin: 12px;
+    color: #b77b34;
+}
+
+#bookingForm {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm button {
+    width: 100%;
+    padding: 14px;
+}
+
+footer {
+    background: #202020;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+.confirmation-card {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.confirmation-card p {
+    margin: 18px;
+}
+/* Print Receipt Design */
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .confirmation-card {
+        box-shadow: none;
+        border: 1px solid #222;
+        margin: 20px auto;
+        max-width: 500px;
+    }
+
+    .confirmation-card button,
+    .confirmation-card .book-link {
+        display: none;
+    }
+
+    .confirmation-card h1 {
+        background: white;
+        color: black;
+    }
+}
+/* ADMIN DASHBOARD DESIGN */
+
+.admin-page {
+    background: #f3f0e9;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.admin-navbar {
+    background: #171717;
+    color: #d6a45d;
+    padding: 20px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-navbar h2 {
+    color: #d6a45d;
+    margin: 0;
+}
+
+.admin-navbar button {
+    background: #c58b45;
+    color: #171717;
+    font-weight: bold;
+}
+
+.admin-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 30px;
+}
+
+.admin-heading {
+    margin-bottom: 30px;
+}
+
+.admin-heading h1 {
+    background: #222;
+    color: #d6a45d;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.admin-heading p {
+    color: #666;
+}
+
+.admin-page .dashboard-cards {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.admin-page .card {
+    border-top: 4px solid #c58b45;
+    transition: transform 0.2s;
+}
+
+.admin-page .card:hover {
+    transform: translateY(-5px);
+}
+
+.admin-page .card h2 {
+    color: #c58b45;
+}
+
+.booking-panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.booking-panel h2 {
+    color: #222;
+    margin-top: 0;
+}
+
+.admin-page .search-filter {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.admin-page .search-filter input,
+.admin-page .search-filter select {
+    padding: 12px;
+    flex: 1;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-page table {
+    min-width: 850px;
+}
+
+.admin-page th {
+    background: #222;
+    color: #d6a45d;
+}
+
+.admin-page td {
+    padding: 14px 10px;
+}
+
+.admin-page button:hover {
+    background: #d6a45d;
+    color: #171717;
+}
+
+@media(max-width: 768px) {
+    .admin-page .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .admin-container {
+        padding: 15px;
+    }
+
+    .admin-page .search-filter {
+        flex-direction: column;
+    }
+}
+
+@media(max-width: 480px) {
+    .admin-page .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-navbar {
+        padding: 15px;
+    }
+}/* BOOKING STATUS COLORS */
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.status-badge.pending {
+    background: #fff0d6;
+    color: #9a5b00;
+}
+
+.status-badge.confirmed {
+    background: #dcecff;
+    color: #1456a0;
+}
+
+.status-badge.completed {
+    background: #dff5e5;
+    color: #176b35;
+}
+
+.status-badge.cancelled {
+    background: #ffe0e0;
+    color: #a11b1b;
+}
+.service-stat-card {
+    background: #f3f0e9;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #c58b45;
+    border-radius: 8px;
+}
+
+.service-stat-card h3 {
+    margin: 0 0 8px;
+}
+
+.service-stat-card p {
+    margin: 0;
+    color: #c58b45;
+    font-weight: bold;
+}
+.stat-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stat-heading strong {
+    color: #c58b45;
+    font-size: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #e5e5e5;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #c58b45;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+/* Monthly Booking Bar Chart */
+
+.monthly-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 25px;
+    min-height: 250px;
+    padding: 25px 10px;
+    overflow-x: auto;
+}
+
+.chart-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 65px;
+    gap: 8px;
+}
+
+.chart-column strong {
+    color: #c58b45;
+    font-size: 16px;
+}
+
+.chart-bar {
+    width: 45px;
+    background: #c58b45;
+    border-radius: 7px 7px 0 0;
+    min-height: 8px;
+    transition: height 0.4s ease;
+}
+
+.chart-column span {
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}

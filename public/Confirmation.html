@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation - Elite Barbershop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="confirmation-card">
+
+        <h1>Booking Successful!</h1>
+
+        <h2>Thank You for Choosing Us!</h2>
+
+        <hr>
+
+        <h3>Booking Receipt</h3>
+
+        <p>
+            <strong>Booking ID:</strong>
+            <span id="bookingId"></span>
+        </p>
+
+        <p>
+            <strong>Customer Name:</strong>
+            <span id="customerName"></span>
+        </p>
+
+        <p>
+            <strong>Service:</strong>
+            <span id="service"></span>
+        </p>
+
+        <p>
+            <strong>Date:</strong>
+            <span id="date"></span>
+        </p>
+
+        <p>
+            <strong>Time:</strong>
+            <span id="time"></span>
+        </p>
+
+        <p>
+            <strong>Status:</strong> Pending
+        </p>
+
+        <hr>
+
+        <button onclick="window.print()">Print Receipt</button>
+
+        <br><br>
+
+        <a href="/" class="book-link">Back to Home</a>
+
+    </div>
+
+    <script src="confirmation.js"></script>
+
+</body>
+</html>

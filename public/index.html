@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Barbershop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>ELITE BARBERSHOP</h2>
+        <a href="admin.html">Admin Login</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Look Sharp. Feel Confident.</h1>
+        <p>Professional grooming and styling services.</p>
+        <a href="#booking" class="book-link">Book Appointment</a>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+            <div class="service-card">
+                <h3>Haircut</h3>
+                <p>Professional Haircut</p>
+                <h3>₹150</h3>
+            </div>
+
+            <div class="service-card">
+                <h3>Beard Trim</h3>
+                <p>Beard Styling</p>
+                <h3>₹100</h3>
+            </div>
+
+            <div class="service-card">
+                <h3>Hair Styling</h3>
+                <p>Modern Hair Styling</p>
+                <h3>₹200</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+        <h2>Book Your Appointment</h2>
+
+        <form id="bookingForm">
+            <input type="text" placeholder="Customer Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <input type="date" required>
+            <input type="time" required>
+
+            <select required>
+                <option value="">Select Service</option>
+                <option value="Haircut">Haircut - ₹150</option>
+                <option value="Beard Trim">Beard Trim - ₹100</option>
+                <option value="Hair Styling">Hair Styling - ₹200</option>
+            </select>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Elite Barbershop. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
