@@ -115,7 +115,7 @@ function requireAdmin(req, res, next) {
 // ==============================
 
 app.get("/api/test", (req, res) => {
-
+console.log("ROOT ROUTE VERSION 2");
     res.json({
         message: "Backend working!"
     });
