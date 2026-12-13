@@ -1,73 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elite Barbershop</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barber Shop Management</title>
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
-    <nav class="navbar">
-        <h2>ELITE BARBERSHOP</h2>
-        <a href="admin.html">Admin Login</a>
-    </nav>
+  <header>
+    <h1>✂️ Barber Shop Management</h1>
+    <p>Welcome to our Barber Shop</p>
+  </header>
 
-    <section class="hero">
-        <h1>Look Sharp. Feel Confident.</h1>
-        <p>Professional grooming and styling services.</p>
-        <a href="#booking" class="book-link">Book Appointment</a>
+  <main>
+    <section class="form-section">
+      <h2>Book an Appointment</h2>
+
+      <form id="bookingForm">
+        <label for="name">Customer Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+        <label for="service">Select Service</label>
+        <select id="service" required>
+          <option value="">Choose a service</option>
+          <option value="Haircut">Haircut</option>
+          <option value="Beard Trim">Beard Trim</option>
+          <option value="Hair Wash">Hair Wash</option>
+          <option value="Haircut + Beard">Haircut + Beard</option>
+        </select>
+
+        <label for="date">Appointment Date</label>
+        <input type="date" id="date" required>
+
+        <button type="submit">Book Appointment</button>
+      </form>
+
+      <p id="message"></p>
     </section>
 
-    <section class="services">
-        <h2>Our Services</h2>
-
-        <div class="service-container">
-            <div class="service-card">
-                <h3>Haircut</h3>
-                <p>Professional Haircut</p>
-                <h3>₹150</h3>
-            </div>
-
-            <div class="service-card">
-                <h3>Beard Trim</h3>
-                <p>Beard Styling</p>
-                <h3>₹100</h3>
-            </div>
-
-            <div class="service-card">
-                <h3>Hair Styling</h3>
-                <p>Modern Hair Styling</p>
-                <h3>₹200</h3>
-            </div>
-        </div>
+    <section class="appointments-section">
+      <h2>Appointments</h2>
+      <div id="appointments">
+        <p>Loading appointments...</p>
+      </div>
     </section>
+  </main>
 
-    <section class="booking-section" id="booking">
-        <h2>Book Your Appointment</h2>
+  <footer>
+    <p>© 2026 Barber Shop Management</p>
+  </footer>
 
-        <form id="bookingForm">
-            <input type="text" placeholder="Customer Name" required>
-            <input type="tel" placeholder="Phone Number" required>
-            <input type="date" required>
-            <input type="time" required>
-
-            <select required>
-                <option value="">Select Service</option>
-                <option value="Haircut">Haircut - ₹150</option>
-                <option value="Beard Trim">Beard Trim - ₹100</option>
-                <option value="Hair Styling">Hair Styling - ₹200</option>
-            </select>
-
-            <button type="submit">Book Now</button>
-        </form>
-    </section>
-
-    <footer>
-        <p>© 2026 Elite Barbershop. All Rights Reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
-
+  <script src="/script.js"></script>
 </body>
 </html>
